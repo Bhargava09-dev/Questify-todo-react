@@ -1,17 +1,90 @@
-# React + Vite
+# 🎮 Questify – Gamified Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Questify is a modern, gaming-inspired Todo application built with React. It transforms everyday task management into an engaging experience with a gamified interface, making productivity more fun and interactive.
 
-Currently, two official plugins are available:
+🚀 **Live Demo:** https://questify-gaming-todo.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🎯 **Task Management** – Add, manage, and track daily tasks.
+- 🎮 **Gaming-Inspired UI** – Enjoy a visually engaging gaming-style interface.
+- ⚡ **Interactive Experience** – Smooth and responsive user interactions.
+- 📱 **Responsive Design** – Accessible across different screen sizes.
+- 🎨 **Modern UI** – Clean design with an attractive visual experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js
+- **Language:** JavaScript
+- **Styling:** CSS
+- **Build Tool:** Vite
+- **Deployment:** Netlify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Questify-todo-react" 
+## 🌐 Live Application
+
+Try Questify here:
+
+👉 https://questify-gaming-todo.netlify.app
+
+## 💻 Run Locally
+
+Follow these steps to run the project on your local machine.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Questify
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open in your browser**
+
+```text
+http://localhost:5173
+```
+
+## 📂 Project Structure
+
+```text
+Questify/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🎯 Project Goal
+
+The goal of Questify is to make traditional task management more enjoyable by combining productivity with gaming-inspired design and interactive user experiences.
+
+## 👨‍💻 Developer
+
+Developed as a React frontend project to explore modern UI development and interactive web application design.
+
+---
+
+⭐ If you like this project, consider giving it a star!
